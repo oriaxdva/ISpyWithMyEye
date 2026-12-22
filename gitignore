@@ -1,0 +1,19 @@
+# --- отчёты: НИКОГДА не коммитить (карта вашей сети!) ---
+report*.json
+report*.csv
+dossier*.txt
+*.csv
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- IDE/ОС ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
